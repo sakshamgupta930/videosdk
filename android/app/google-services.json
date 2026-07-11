@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "669148320669",
+    "project_id": "videosdk9303",
+    "storage_bucket": "videosdk9303.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669148320669:android:83fc8fc1abfc4ec03fd574",
+        "android_client_info": {
+          "package_name": "com.connect.now"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn5VsMvfJX8orQUHVUJdIb7sXKFNQilgw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669148320669:android:acd87a9b0871f3023fd574",
+        "android_client_info": {
+          "package_name": "com.example.practice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn5VsMvfJX8orQUHVUJdIb7sXKFNQilgw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

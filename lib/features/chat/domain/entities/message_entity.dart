@@ -1,0 +1,14 @@
+// File: lib/features/chat/domain/entities/message_entity.dart
+class MessageEntity {
+  final String id;
+  final String senderId;
+  final String text;
+  final DateTime sentAt;
+
+  const MessageEntity({
+    required this.id,
+    required this.senderId,
+    required this.text,
+    required this.sentAt,
+  });
+}
