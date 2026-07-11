@@ -1,6 +1,6 @@
 # ConnectNow - Video Calling App
 
-ConnectNow is a production-structured, interview-friendly Flutter application built for real-time video calling. It leverages Clean Architecture, Firebase (Anonymous Authentication, Cloud Firestore), WebRTC (`flutter_webrtc`), and Riverpod for state management.
+ConnectNow is a production-structured, Flutter application built for real-time video calling. It leverages Clean Architecture, Firebase (Anonymous Authentication, Cloud Firestore), WebRTC (`flutter_webrtc`), and Riverpod for state management.
 
 ---
 
@@ -167,5 +167,3 @@ The test suite validates:
 For a production deployment, the following improvements are recommended:
 1. **TURN Server**: STUN servers resolve public IP addresses, but fail in symmetric NAT networks (e.g., enterprise firewalls or mobile carriers). A dedicated TURN server (e.g., coturn hosted on AWS or Twilio Network Traversal) acts as a media relay to guarantee 100% call connection rates.
 2. **Security Rules**: Enforce Firestore Security Rules to restrict unauthorized reading or editing of other users' calls, messages, and presence.
-3. **Push Notifications**: When a user's app is terminated or in background sleep, WebRTC streams cannot keep persistent connections. Integrating Firebase Cloud Messages (FCM) or Apple Push Notification service (APNs) sends system-level alerts to wake the app and accept incoming calls.
-4. **Scalability**: For group calling or low-bandwidth optimization, transition WebRTC connections from peer-to-peer (Mesh) to a Media Server architecture (SFU/MCU) such as LiveKit, Janus, or Mediasoup.
